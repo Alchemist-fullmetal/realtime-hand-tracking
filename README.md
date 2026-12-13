@@ -32,10 +32,6 @@ A computer-vision project that detects and tracks hand landmarks from a live web
 6. **Gesture Labeling:** Maps finger states to recognized gesture names (`Fist`, `Open palm`, `Point`, `Peace`).
 7. **FPS Overlay:** Computes frame deltas and draws the current FPS on screen.
 
-## Demo
-
-> TODO: Record a short GIF/video of the real webcam demo.
-
 ## Installation & Run
 
 1. Create a virtual environment:
@@ -66,3 +62,7 @@ A computer-vision project that detects and tracks hand landmarks from a live web
 Press `q` to exit the application.
 
 > **Note:** Webcam permissions are required. MediaPipe availability can vary by Python version; Python 3.10 or 3.11 is recommended.
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
